@@ -14,15 +14,15 @@ export const routes: Routes = [
         component:PostDashboard
     },
     {
-        path : 'post/add',
+        path : 'posts/add',
         component : PostForm
     },
     {
-        path : 'post/:id',
+        path : 'posts/:id',
         component :PostDetails
     },
     {
-        path : 'post/:id/edit',
+        path : 'posts/:id/edit',
         component : PostForm
     }
 ];
