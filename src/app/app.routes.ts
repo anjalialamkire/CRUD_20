@@ -23,6 +23,6 @@ export const routes: Routes = [
     },
     {
         path : 'posts/:id/edit',
-        component : PostForm
+        component :PostForm
     }
 ];

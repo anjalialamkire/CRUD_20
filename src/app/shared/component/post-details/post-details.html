@@ -1,1 +1,34 @@
-<p>post-details works!</p>
+@if (selectedPost()) {
+  <mat-card class="p-4 alert-primary">
+
+   <mat-card-header>
+     <mat-card-title>
+        <button mat-icon-button  routerLink="/posts" >
+            <mat-icon>arrow_back</mat-icon>
+        </button>
+        <h1>
+             {{ selectedPost()?.title }}
+        </h1>
+     
+    </mat-card-title>
+   </mat-card-header>
+
+    <mat-card-content class="mb-3">
+      <p>
+        {{ selectedPost()?.body }}
+      </p>
+    </mat-card-content>
+
+    <mat-card-actions>
+      <button
+      (click)="onEditClick()"
+      mat-raised-button class="mr-2">
+        Edit
+      </button>
+
+      <button mat-raised-button>
+        Remove
+      </button>
+    </mat-card-actions>
+  </mat-card>
+}
